@@ -1,1 +1,7 @@
-print("Hola Mundo")
+print ("Hola Mundo")
+
+print("Chau Mundo")
+
+print("Hola de nuevo")
+
+print("Chau de nuevo")
